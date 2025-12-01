@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "module": "esnext",
+    "target": "es2020",
+    "moduleResolution": "node"
+  },
+  "exclude": ["node_modules"]
+}
